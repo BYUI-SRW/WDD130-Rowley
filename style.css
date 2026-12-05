@@ -39,6 +39,7 @@ body {
     height: 300px;
     justify-self: center;
     display: flex;
+    margin: 0 auto;
 }
 
 main {

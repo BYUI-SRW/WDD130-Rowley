@@ -38,6 +38,7 @@ body {
     display: block;
     height: 300px;
     justify-self: center;
+    display: flex;
 }
 
 main {
